@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>CL_001942_png_jpg.rf.c53eaac201f8251b894ad47127c55d48.jpg</filename>
+	<path>CL_001942_png_jpg.rf.c53eaac201f8251b894ad47127c55d48.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Break-Hole-Collapse-Kink</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>260</xmin>
+			<xmax>329</xmax>
+			<ymin>55</ymin>
+			<ymax>613</ymax>
+		</bndbox>
+	</object>
+</annotation>

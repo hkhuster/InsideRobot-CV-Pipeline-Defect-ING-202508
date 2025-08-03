@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>CL_001252_png_jpg.rf.70cddab86ea3469a402e57a58dcc32c5.jpg</filename>
+	<path>CL_001252_png_jpg.rf.70cddab86ea3469a402e57a58dcc32c5.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Slabbing-Spalling-Delamination-Patches</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>25</xmin>
+			<xmax>495</xmax>
+			<ymin>189</ymin>
+			<ymax>572</ymax>
+		</bndbox>
+	</object>
+</annotation>

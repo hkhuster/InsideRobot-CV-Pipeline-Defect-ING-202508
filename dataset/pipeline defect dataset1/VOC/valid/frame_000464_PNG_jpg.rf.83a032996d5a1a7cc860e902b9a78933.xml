@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>frame_000464_PNG_jpg.rf.83a032996d5a1a7cc860e902b9a78933.jpg</filename>
+	<path>frame_000464_PNG_jpg.rf.83a032996d5a1a7cc860e902b9a78933.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Deformation-Shape</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>252</xmin>
+			<xmax>421</xmax>
+			<ymin>210</ymin>
+			<ymax>324</ymax>
+		</bndbox>
+	</object>
+</annotation>

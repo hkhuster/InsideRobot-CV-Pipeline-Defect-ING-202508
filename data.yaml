@@ -1,0 +1,8 @@
+path: E:/yolo13/yolov13/sewer_defect(DST1007) # dataset root dir
+train: E:/yolo13/yolov13/sewer_defect(DST1007)/images/train # train images (relative to 'path') 4 images
+val: E:/yolo13/yolov13/sewer_defect(DST1007)/images/valid # val images (relative to 'path') 4 images
+test: E:/yolo13/yolov13/sewer_defect(DST1007)/images/test # test images (optional)
+
+nc: 7
+names: ['断裂孔洞崩塌曲折', '裂缝/断裂', '变形/形状', '劣化', '接缝', '板材剥落补丁', '表面损伤腐蚀']
+

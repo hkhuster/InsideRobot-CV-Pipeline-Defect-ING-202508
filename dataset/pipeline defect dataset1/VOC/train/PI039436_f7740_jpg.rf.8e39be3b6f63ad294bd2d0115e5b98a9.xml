@@ -1,0 +1,14 @@
+<annotation>
+	<folder></folder>
+	<filename>PI039436_f7740_jpg.rf.8e39be3b6f63ad294bd2d0115e5b98a9.jpg</filename>
+	<path>PI039436_f7740_jpg.rf.8e39be3b6f63ad294bd2d0115e5b98a9.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>

@@ -1,0 +1,14 @@
+<annotation>
+	<folder></folder>
+	<filename>frame_000606_PNG_jpg.rf.135df0b50c9835056901ad582d63baee.jpg</filename>
+	<path>frame_000606_PNG_jpg.rf.135df0b50c9835056901ad582d63baee.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>

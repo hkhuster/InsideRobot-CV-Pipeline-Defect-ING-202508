@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>B_186_SL4030035_MH4637714877_20150505_1343_jpg.rf.eaa7dd382b079bfeb09c14f4f3db5b85.jpg</filename>
+	<path>B_186_SL4030035_MH4637714877_20150505_1343_jpg.rf.eaa7dd382b079bfeb09c14f4f3db5b85.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Joints</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>29</xmin>
+			<xmax>123</xmax>
+			<ymin>151</ymin>
+			<ymax>481</ymax>
+		</bndbox>
+	</object>
+</annotation>

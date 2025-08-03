@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>PI009859_f60_jpg.rf.d940503ea0cb86c217d45a0092ca1ea7.jpg</filename>
+	<path>PI009859_f60_jpg.rf.d940503ea0cb86c217d45a0092ca1ea7.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Joints</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>374</xmin>
+			<xmax>625</xmax>
+			<ymin>50</ymin>
+			<ymax>222</ymax>
+		</bndbox>
+	</object>
+</annotation>

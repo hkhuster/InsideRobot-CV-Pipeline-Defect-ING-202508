@@ -1,0 +1,14 @@
+<annotation>
+	<folder></folder>
+	<filename>B_136_SL1450705_MH3417510693_20141209_0306_jpg.rf.8cefd50edac56f065b3abef21f9e8ac7.jpg</filename>
+	<path>B_136_SL1450705_MH3417510693_20141209_0306_jpg.rf.8cefd50edac56f065b3abef21f9e8ac7.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>

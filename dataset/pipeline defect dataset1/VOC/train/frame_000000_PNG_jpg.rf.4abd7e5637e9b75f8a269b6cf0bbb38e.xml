@@ -1,0 +1,53 @@
+<annotation>
+	<folder></folder>
+	<filename>frame_000000_PNG_jpg.rf.4abd7e5637e9b75f8a269b6cf0bbb38e.jpg</filename>
+	<path>frame_000000_PNG_jpg.rf.4abd7e5637e9b75f8a269b6cf0bbb38e.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Surface Damage Corrosion</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>418</xmin>
+			<xmax>470</xmax>
+			<ymin>303</ymin>
+			<ymax>388</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Surface Damage Corrosion</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>540</xmin>
+			<xmax>640</xmax>
+			<ymin>40</ymin>
+			<ymax>465</ymax>
+		</bndbox>
+	</object>
+	<object>
+		<name>Surface Damage Corrosion</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>428</xmin>
+			<xmax>541</xmax>
+			<ymin>121</ymin>
+			<ymax>301</ymax>
+		</bndbox>
+	</object>
+</annotation>

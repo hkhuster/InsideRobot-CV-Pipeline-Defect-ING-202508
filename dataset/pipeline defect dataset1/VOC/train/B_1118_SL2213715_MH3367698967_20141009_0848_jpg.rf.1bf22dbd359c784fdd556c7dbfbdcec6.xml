@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>B_1118_SL2213715_MH3367698967_20141009_0848_jpg.rf.1bf22dbd359c784fdd556c7dbfbdcec6.jpg</filename>
+	<path>B_1118_SL2213715_MH3367698967_20141009_0848_jpg.rf.1bf22dbd359c784fdd556c7dbfbdcec6.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Crack-Fracture</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>379</xmin>
+			<xmax>438</xmax>
+			<ymin>8</ymin>
+			<ymax>57</ymax>
+		</bndbox>
+	</object>
+</annotation>

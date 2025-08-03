@@ -1,0 +1,14 @@
+<annotation>
+	<folder></folder>
+	<filename>CC_188_SL6000-049-2001_MH5393721526_20150625_1017_jpg.rf.4244a136277463eef9d0d72e141a5b50.jpg</filename>
+	<path>CC_188_SL6000-049-2001_MH5393721526_20150625_1017_jpg.rf.4244a136277463eef9d0d72e141a5b50.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>

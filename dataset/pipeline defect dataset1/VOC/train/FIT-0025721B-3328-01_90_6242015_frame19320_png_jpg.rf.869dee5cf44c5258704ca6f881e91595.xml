@@ -1,0 +1,14 @@
+<annotation>
+	<folder></folder>
+	<filename>FIT-0025721B-3328-01_90_6242015_frame19320_png_jpg.rf.869dee5cf44c5258704ca6f881e91595.jpg</filename>
+	<path>FIT-0025721B-3328-01_90_6242015_frame19320_png_jpg.rf.869dee5cf44c5258704ca6f881e91595.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+</annotation>

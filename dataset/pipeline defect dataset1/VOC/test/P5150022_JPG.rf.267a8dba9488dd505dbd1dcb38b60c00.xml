@@ -1,0 +1,27 @@
+<annotation>
+	<folder></folder>
+	<filename>P5150022_JPG.rf.267a8dba9488dd505dbd1dcb38b60c00.jpg</filename>
+	<path>P5150022_JPG.rf.267a8dba9488dd505dbd1dcb38b60c00.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Joints</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>72</xmin>
+			<xmax>600</xmax>
+			<ymin>5</ymin>
+			<ymax>231</ymax>
+		</bndbox>
+	</object>
+</annotation>

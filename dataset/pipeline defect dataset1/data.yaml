@@ -1,0 +1,8 @@
+path: ../datasets/sewer_defect(DST1007)  # dataset root dir
+train: images/train # train images (relative to 'path') 4 images
+val: images/valid # val images (relative to 'path') 4 images
+test: images/test # test images (optional)
+
+nc: 7
+names: ['Break-Hole-Collapse-Kink', 'Crack-Fracture', 'Deformation-Shape', 'Deterioration', 'Joints', 'Slabbing-Spalling-Delamination-Patches', 'Surface Damage Corrosion']
+

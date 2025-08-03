@@ -1,0 +1,11 @@
+path: E:/yolo13/yolov13/data
+train: E:/yolo13/yolov13/data/train/images
+val: E:/yolo13/yolov13/data/val/images
+nc: 6
+names: 
+  0: 变形
+  1: 障碍物
+  2: 破裂
+  3: 断开
+  4: 错位
+  5: 沉积
